@@ -1,4 +1,4 @@
-# Atividade Git e GitHub - Bolsa Futuro Digital
+# Atividade Git e GitHub
 
 Este repositório contém exemplos de códigos em Python usados para praticar os conceitos de versionamento de código com **Git e GitHub**.
 
